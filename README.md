@@ -103,6 +103,7 @@ Reference architectures across lakehouse design, AI agent orchestration, data me
 Articles published on data engineering, AI systems, and platform architecture.
 
 <!-- BLOG-POST-LIST:START -->
+- [From Data Marts to Context Marts: Engineering Trusted Knowledge for AI](https://aradsouza.medium.com/from-data-marts-to-context-marts-engineering-trusted-knowledge-for-ai-a44b48397001?source=rss-670f6306e3c0------2)
 - [dbt Context Engineering: Turning Your Data Platform into an AI-Ready Knowledge System](https://aradsouza.medium.com/dbt-context-engineering-turning-your-data-platform-into-an-ai-ready-knowledge-system-0cf1115c86af?source=rss-670f6306e3c0------2)
 - [Altimate Code and the Rise of the AI Engineering Harness](https://medium.com/towards-data-engineering/altimate-code-and-the-rise-of-the-ai-engineering-harness-c8caee6f80c2?source=rss-670f6306e3c0------2)
 - [The Hidden Dependency Behind Reliable AI Agents](https://aradsouza.medium.com/the-hidden-dependency-behind-reliable-ai-agents-a5b60c36a4e2?source=rss-670f6306e3c0------2)
@@ -112,7 +113,6 @@ Articles published on data engineering, AI systems, and platform architecture.
 - [Your AI Agent Was Reading the Wrong dbt docs](https://medium.com/towards-data-engineering/your-ai-agent-was-reading-the-wrong-dbt-docs-0bb3f1238189?source=rss-670f6306e3c0------2)
 - [dbt v1.12 vars.yml: A Five-Year Community Ask, Finally Answered](https://medium.com/towards-data-engineering/dbt-v1-12-vars-yml-a-five-year-community-ask-finally-answered-06dd484a1f8c?source=rss-670f6306e3c0------2)
 - [dbt Core v1.12 Rewrites the Semantic Layer Spec](https://medium.com/towards-data-engineering/dbt-core-v1-12-rewrites-the-semantic-layer-spec-52a548a06637?source=rss-670f6306e3c0------2)
-- [Testing AI Skills Like a Software Engineer](https://blog.dataengineerthings.org/how-i-use-promptfoo-to-test-and-grade-an-agile-ai-skill-20e3e66cb3c4?source=rss-670f6306e3c0------2)
 <!-- BLOG-POST-LIST:END -->
 
 ---
