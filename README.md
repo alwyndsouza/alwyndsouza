@@ -103,8 +103,9 @@ Reference architectures across lakehouse design, AI agent orchestration, data me
 Articles published on data engineering, AI systems, and platform architecture.
 
 <!-- BLOG-POST-LIST:START -->
+- [Does Your Enterprise AI Strategy Really Need an Ontology?](https://aradsouza.medium.com/does-your-enterprise-ai-strategy-really-need-an-ontology-f05aa17d4de8?source=rss-670f6306e3c0------2)
 - [Beyond the Semantic Layer: Architecting Enterprise Knowledge for AI](https://aradsouza.medium.com/beyond-the-semantic-layer-architecting-enterprise-knowledge-for-ai-6f4ddaed278a?source=rss-670f6306e3c0------2)
-- [From Data Marts to Context Marts: Engineering Trusted Knowledge for AI](https://aradsouza.medium.com/from-data-marts-to-context-marts-engineering-trusted-knowledge-for-ai-a44b48397001?source=rss-670f6306e3c0------2)
+- [From Data Marts to Context Marts: Engineering Trusted Knowledge for AI](https://levelup.gitconnected.com/from-data-marts-to-context-marts-engineering-trusted-knowledge-for-ai-a44b48397001?source=rss-670f6306e3c0------2)
 - [Altimate Code and the Rise of the AI Engineering Harness](https://medium.com/towards-data-engineering/altimate-code-and-the-rise-of-the-ai-engineering-harness-c8caee6f80c2?source=rss-670f6306e3c0------2)
 - [The Hidden Dependency Behind Reliable AI Agents](https://aradsouza.medium.com/the-hidden-dependency-behind-reliable-ai-agents-a5b60c36a4e2?source=rss-670f6306e3c0------2)
 - [dbt Wizard CLI: An AI Agent Built for Analytics Engineering](https://blog.dataengineerthings.org/dbt-wizard-cli-the-ai-agent-analytics-engineers-have-been-waiting-for-fc43ed16d2b4?source=rss-670f6306e3c0------2)
@@ -112,7 +113,6 @@ Articles published on data engineering, AI systems, and platform architecture.
 - [AI Skills Need CI/CD Too](https://aradsouza.medium.com/ai-skills-need-ci-cd-too-c06be3b2c4c9?source=rss-670f6306e3c0------2)
 - [Your AI Agent Was Reading the Wrong dbt docs](https://medium.com/towards-data-engineering/your-ai-agent-was-reading-the-wrong-dbt-docs-0bb3f1238189?source=rss-670f6306e3c0------2)
 - [dbt v1.12 vars.yml: A Five-Year Community Ask, Finally Answered](https://medium.com/towards-data-engineering/dbt-v1-12-vars-yml-a-five-year-community-ask-finally-answered-06dd484a1f8c?source=rss-670f6306e3c0------2)
-- [dbt Core v1.12 Rewrites the Semantic Layer Spec](https://medium.com/towards-data-engineering/dbt-core-v1-12-rewrites-the-semantic-layer-spec-52a548a06637?source=rss-670f6306e3c0------2)
 <!-- BLOG-POST-LIST:END -->
 
 ---
